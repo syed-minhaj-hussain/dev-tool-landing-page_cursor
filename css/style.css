@@ -8,7 +8,7 @@
   --primary-color: #f54e00;
   --white-color: #f7f7f4;
   --dark-primary-color: #14120b;
-  --dark-secondary-color: #26251e;
+  --dark-secondary-color: #1b1913;
   --light-color: #9a9993;
 }
 
@@ -107,7 +107,7 @@ li {
 }
 
 #main .hero-img {
-  margin-top: 50px;
+  margin-top: 4rem;
   width: 100%;
   border-radius: 5px;
 }
@@ -137,8 +137,57 @@ li {
   display: flex;
   justify-content: center;
   align-items: center;
+  border-radius: 3px;
 }
 
 .image-item img {
   width: 80px;
+}
+
+/* Features */
+#features .card {
+  width: 100%;
+  padding: 1rem;
+  margin-bottom: 6rem;
+  background-color: var(--dark-secondary-color);
+  border-radius: 2px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 2rem;
+  line-height: 1.5;
+}
+
+.card .card-text {
+  flex: 2;
+}
+.card .card-image {
+  line-height: 0;
+  flex: 3;
+}
+
+.card-image img {
+  border-radius: 2px;
+}
+
+.card-reverse {
+  flex-direction: row-reverse;
+}
+
+.card h3 {
+  font-size: 22px;
+  font-weight: 400;
+}
+
+.card p {
+  font-size: 22px;
+  color: var(--light-color);
+  font-weight: 400;
+}
+
+.card a {
+  color: var(--primary-color);
+  display: inline-block;
+  margin-top: 1rem;
+  font-weight: 600;
 }
