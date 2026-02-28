@@ -326,3 +326,34 @@ li {
 #changelog a {
   color: var(--primary-color);
 }
+
+/* Team */
+#team {
+  background-color: var(--dark-secondary-color);
+  padding: 1rem;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  margin-bottom: 8rem;
+}
+
+#team .team-text {
+  flex: 2;
+}
+
+#team .team-img {
+  flex: 3;
+  border-radius: 5px;
+}
+
+.team-text p {
+  font-size: 26px;
+  font-weight: 350;
+  margin-bottom: 1rem;
+}
+
+.team-text a {
+  color: var(--primary-color);
+  font-size: 18px;
+}
