@@ -1,0 +1,35 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #f54e00;
+  --white-color: #f7f7f4;
+  --dark-color: #26251e;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+  background-color: var(--dark-color);
+  color: var(--white-color);
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  text-decoration: none;
+}
+
+li {
+  list-style: none;
+}
+
+/* Utility Classes */
+.container-lg {
+  max-width: 1320px;
+  margin: 0 auto;
+}
