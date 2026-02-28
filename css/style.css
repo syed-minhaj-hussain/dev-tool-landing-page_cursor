@@ -87,6 +87,7 @@ li {
 #main {
   margin-top: 100px;
 }
+
 #main h1 {
   font-size: 27px;
   font-weight: 300;
@@ -108,4 +109,36 @@ li {
 #main .hero-img {
   margin-top: 50px;
   width: 100%;
+  border-radius: 5px;
+}
+
+/* Trusted by */
+#trusted {
+  padding: 5rem 0 7rem;
+}
+
+#trusted h2 {
+  margin-bottom: 1rem;
+  text-align: center;
+  font-size: 16px;
+  font-weight: 300;
+}
+
+#trusted .images-flex {
+  display: flex;
+  width: 100%;
+  gap: 1rem;
+}
+
+.images-flex .image-item {
+  flex: 1;
+  background-color: var(--dark-secondary-color);
+  padding: 1.25rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.image-item img {
+  width: 80px;
 }
