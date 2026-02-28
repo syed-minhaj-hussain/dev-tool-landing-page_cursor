@@ -57,7 +57,7 @@ li {
 
 /* Header */
 #header .nav {
-  padding: 0.8rem 1rem 1rem;
+  padding: 0.8rem 0 1rem;
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -81,4 +81,31 @@ li {
   a:hover {
     opacity: 0.9;
   }
+}
+
+/* Main */
+#main {
+  margin-top: 100px;
+}
+#main h1 {
+  font-size: 27px;
+  font-weight: 300;
+  margin-bottom: 1rem;
+  line-height: 1.5;
+}
+
+#main .btn {
+  padding: 0.8rem 1.2rem;
+  font-size: 18px;
+  border-radius: 1.5rem;
+  cursor: pointer;
+
+  &:hover {
+    opacity: 0.8;
+  }
+}
+
+#main .hero-img {
+  margin-top: 50px;
+  width: 100%;
 }
