@@ -8,6 +8,7 @@
   --primary-color: #f54e00;
   --white-color: #f7f7f4;
   --dark-primary-color: #14120b;
+  --dark-black-color: #14130a;
   --dark-secondary-color: #1b1913;
   --light-color: #9a9993;
 }
@@ -356,4 +357,62 @@ li {
 .team-text a {
   color: var(--primary-color);
   font-size: 18px;
+}
+
+/* CTA */
+#cta {
+  background-color: #0e0e0e;
+  padding: 8rem 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#cta h2 {
+  font-size: 4rem;
+  font-weight: 400;
+}
+
+#cta .btn {
+  font-size: 18px;
+  padding: 1rem 2rem;
+  border-radius: 2rem;
+}
+
+/* Footer */
+#footer {
+  padding: 5rem 0;
+  color: var(--light-color);
+}
+
+#footer .footer-container {
+  display: flex;
+  margin-bottom: 4rem;
+}
+
+#footer .footer-container section {
+  flex: 1;
+  font-weight: 400;
+  font-size: 15px;
+}
+
+#footer .footer-container section h3 {
+  color: var(--light-color);
+}
+
+#footer .footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 300;
+}
+
+.footer-bottom .right-side {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.7rem 1rem;
+  border-radius: 1.5rem;
 }
