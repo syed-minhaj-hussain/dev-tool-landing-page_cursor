@@ -55,6 +55,12 @@ li {
   border-radius: 1rem;
 }
 
+.pill {
+  padding: 0.2rem 0.8rem;
+  border: 1px solid var(--light-color);
+  border-radius: 1rem;
+}
+
 /* Header */
 #header .nav {
   padding: 0.8rem 0 1rem;
@@ -282,4 +288,41 @@ li {
 
   display: inline-block;
   margin-top: 1rem;
+}
+
+/* Changelog */
+#changelog {
+  margin: 8rem auto;
+}
+
+#changelog h2 {
+  font-size: 26px;
+  font-weight: 350;
+  margin-bottom: 2rem;
+}
+
+#changelog .changelog-container {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.changelog-container .changelog-card {
+  flex: 1;
+  background-color: var(--dark-secondary-color);
+  padding: 1rem;
+  border-radius: 5px;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.changelog-card h3 {
+  font-size: 16px;
+  font-weight: 300;
+  color: var(--light-color);
+  line-height: 2.2;
+}
+
+#changelog a {
+  color: var(--primary-color);
 }
