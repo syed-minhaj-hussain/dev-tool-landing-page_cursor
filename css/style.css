@@ -7,12 +7,15 @@
 :root {
   --primary-color: #f54e00;
   --white-color: #f7f7f4;
-  --dark-color: #26251e;
+  --dark-primary-color: #14120b;
+  --dark-secondary-color: #26251e;
+  --light-color: #9a9993;
 }
 
 body {
   font-family: "Roboto", sans-serif;
-  background-color: var(--dark-color);
+  line-height: 1.8;
+  background-color: var(--dark-primary-color);
   color: var(--white-color);
 }
 
@@ -22,6 +25,11 @@ img {
 
 a {
   text-decoration: none;
+  color: var(--white-color);
+  cursor: pointer;
+}
+a:hover {
+  color: var(--light-color);
 }
 
 li {
@@ -32,4 +40,45 @@ li {
 .container-lg {
   max-width: 1320px;
   margin: 0 auto;
+}
+
+.btn-primary {
+  padding: 0.3rem 1rem;
+  background-color: var(--white-color);
+  color: var(--dark-primary-color);
+  border-radius: 1rem;
+}
+
+.btn-secondary {
+  padding: 0.3rem 1rem;
+  border: 1px solid var(--light-color);
+  border-radius: 1rem;
+}
+
+/* Header */
+#header .nav {
+  padding: 0.8rem 1rem 1rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 350;
+}
+
+#header .logo {
+  width: 100px;
+}
+
+#header .center {
+  display: flex;
+  gap: 2rem;
+}
+
+#header .right-side {
+  display: flex;
+  gap: 0.5rem;
+
+  a:hover {
+    opacity: 0.9;
+  }
 }
